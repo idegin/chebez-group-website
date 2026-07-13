@@ -3,7 +3,7 @@ import type { ComponentProps, ReactNode } from "react";
 
 import { cn } from "@/lib/cn";
 
-type Variant = "primary" | "secondary" | "ghost" | "inverse";
+type Variant = "primary" | "secondary" | "ghost" | "inverse" | "on-brand";
 type Size = "sm" | "md" | "lg";
 
 const base =
@@ -17,6 +17,8 @@ const variants: Record<Variant, string> = {
   ghost: "text-navy-900 hover:bg-neutral-100",
   inverse:
     "border border-white/25 bg-white/5 text-white backdrop-blur-sm hover:border-white/40 hover:bg-white/10",
+  "on-brand":
+    "bg-navy-950 text-white shadow-md hover:-translate-y-0.5 hover:bg-navy-900 active:translate-y-0",
 };
 
 const sizes: Record<Size, string> = {

@@ -242,6 +242,10 @@
     text-wrap: balance;
   }
 
+  :where(section, article, div)[id] {
+    scroll-margin-top: 8rem;
+  }
+
   p {
     text-wrap: pretty;
   }
