@@ -1,27 +1,29 @@
-import { PiCheckCircleBold } from "react-icons/pi";
+import Image from "next/image";
+import { PiCheckCircleBold, PiMapPinBold } from "react-icons/pi";
 
 import { ArcMark } from "@/components/brand/ArcMark";
 import { Button } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
-import { ABOUT, COMPANIES } from "@/lib/site";
-import { cn } from "@/lib/cn";
-
-const ACCENT_BAR: Record<string, string> = {
-  brand: "bg-brand-500",
-  navy: "bg-navy-800",
-  lime: "bg-lime-500",
-};
+import { IMAGES } from "@/lib/images";
+import { ABOUT, CONTACT } from "@/lib/site";
 
 export function AboutPreview() {
   return (
-    <section className="section bg-canvas">
-      <div className="shell grid gap-14 lg:grid-cols-12 lg:gap-16">
+    <section aria-labelledby="about-title" className="section bg-canvas">
+      <div className="shell grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-6">
-          <SectionHeading eyebrow={ABOUT.eyebrow} title={ABOUT.heading} />
+          <SectionHeading
+            id="about-title"
+            eyebrow={ABOUT.eyebrow}
+            title={ABOUT.heading}
+          />
 
           <div className="mt-6 flex flex-col gap-5">
             {ABOUT.body.map((paragraph) => (
-              <p key={paragraph} className="max-w-reading text-body text-ink-muted">
+              <p
+                key={paragraph}
+                className="max-w-reading text-body text-ink-muted"
+              >
                 {paragraph}
               </p>
             ))}
@@ -45,57 +47,46 @@ export function AboutPreview() {
         </div>
 
         <div className="lg:col-span-6">
-          <div className="relative isolate overflow-hidden rounded-section border border-neutral-200 bg-surface p-8 shadow-md sm:p-10">
+          <div className="relative pb-24 sm:pb-28">
             <ArcMark
               strokeWidth={24}
               topClassName="stroke-navy-900/5"
               bottomClassName="stroke-brand-500/10"
-              className="pointer-events-none absolute -top-20 -right-20 -z-10 size-72"
+              className="pointer-events-none absolute -top-16 -right-12 -z-10 size-64"
             />
 
-            <p className="eyebrow text-ink-subtle">The Group Structure</p>
-
-            <div className="mt-6 flex items-center gap-4 rounded-card bg-navy-900 p-5">
-              <span className="font-ui text-h6 font-extrabold text-white">
-                Chebez Group
-              </span>
-              <span className="ml-auto rounded-full bg-white/10 px-3 py-1 text-tiny text-white/70 uppercase">
-                Parent
-              </span>
+            <div className="overflow-hidden rounded-section shadow-lg">
+              <Image
+                src={IMAGES.aboutAerial.src}
+                alt={IMAGES.aboutAerial.alt}
+                placeholder="blur"
+                sizes="(min-width: 1024px) 40vw, 90vw"
+                className="aspect-4/3 w-full object-cover"
+              />
             </div>
 
-            <div className="mt-2 ml-6 border-l border-dashed border-neutral-300 pt-2 pl-6">
-              <ul className="flex flex-col gap-3">
-                {COMPANIES.map((company) => (
-                  <li
-                    key={company.slug}
-                    className="relative flex items-center gap-4 rounded-card border border-neutral-200 bg-canvas p-5"
-                  >
-                    <span
-                      aria-hidden="true"
-                      className="absolute top-1/2 -left-6 h-px w-6 bg-neutral-300"
-                    />
-                    <span
-                      className={cn(
-                        "h-10 w-1 shrink-0 rounded-full",
-                        ACCENT_BAR[company.accent],
-                      )}
-                    />
-                    <span className="min-w-0">
-                      <span className="block font-ui text-small font-bold text-navy-900">
-                        {company.shortName}
-                      </span>
-                      <span className="block text-caption text-ink-muted">
-                        {company.industry}
-                      </span>
-                    </span>
-                    <company.icon
-                      aria-hidden="true"
-                      className="ml-auto size-5 shrink-0 text-ink-subtle"
-                    />
-                  </li>
-                ))}
-              </ul>
+            <div className="absolute bottom-0 left-0 w-2/5 max-w-52 overflow-hidden rounded-card shadow-lg ring-8 ring-canvas">
+              <Image
+                src={IMAGES.aboutOperations.src}
+                alt={IMAGES.aboutOperations.alt}
+                placeholder="blur"
+                sizes="(min-width: 1024px) 16vw, 36vw"
+                className="aspect-square w-full object-cover"
+              />
+            </div>
+
+            <div className="absolute right-0 bottom-4 flex max-w-64 items-start gap-3 rounded-floating bg-navy-900 p-5 shadow-lg">
+              <PiMapPinBold
+                aria-hidden="true"
+                className="mt-0.5 size-5 shrink-0 text-brand-400"
+              />
+              <p className="font-ui text-caption leading-relaxed text-white">
+                <span className="block font-bold">Head office</span>
+                <span className="text-white/75">
+                  {CONTACT.headOffice.area}, {CONTACT.headOffice.city} —{" "}
+                  {CONTACT.headOffice.country}
+                </span>
+              </p>
             </div>
           </div>
         </div>

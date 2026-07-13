@@ -4,7 +4,9 @@ import {
   PiCraneTowerBold,
   PiFacebookLogoBold,
   PiFactoryBold,
+  PiFileTextBold,
   PiForkKnifeBold,
+  PiPackageBold,
   PiHandshakeBold,
   PiInstagramLogoBold,
   PiLeafBold,
@@ -343,6 +345,57 @@ export const VALUES: Value[] = [
     description:
       "Outstanding results across operations, commerce and people. Good enough is not our standard.",
     icon: PiMedalBold,
+  },
+];
+
+export type Certification = {
+  abbr: string;
+  name: string;
+  detail: string;
+};
+
+export const CERTIFICATIONS: Certification[] = [
+  {
+    abbr: "NAFDAC",
+    name: "National Agency for Food and Drug Administration and Control",
+    detail: "Body Plant's date syrup is NAFDAC certified for sale as a food product.",
+  },
+  {
+    abbr: "SON",
+    name: "Standards Organisation of Nigeria",
+    detail: "Certified against the national standard for product quality and safety.",
+  },
+  {
+    abbr: "HALAL",
+    name: "Halal Certified",
+    detail: "Independently certified halal, so the product is open to every household.",
+  },
+];
+
+export type Assurance = {
+  title: string;
+  description: string;
+  icon: IconType;
+};
+
+export const ASSURANCES: Assurance[] = [
+  {
+    title: "Bulk and small-scale supply",
+    description:
+      "We serve both a single order and a high-volume contract, at the same standard.",
+    icon: PiPackageBold,
+  },
+  {
+    title: "Nationwide delivery",
+    description:
+      "Delivery is scheduled around your location and your timeline, anywhere in Nigeria.",
+    icon: PiTruckBold,
+  },
+  {
+    title: "Verified documentation",
+    description:
+      "Land and property come with ownership and title verified before you commit.",
+    icon: PiFileTextBold,
   },
 ];
 

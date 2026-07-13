@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import { cn } from "@/lib/cn";
 
 type SectionHeadingProps = {
+  id?: string;
   eyebrow: string;
   title: ReactNode;
   description?: string;
@@ -12,6 +13,7 @@ type SectionHeadingProps = {
 };
 
 export function SectionHeading({
+  id,
   eyebrow,
   title,
   description,
@@ -33,6 +35,7 @@ export function SectionHeading({
         {eyebrow}
       </p>
       <h2
+        id={id}
         className={cn(
           "mt-4 max-w-3xl text-h2",
           isDark ? "text-white" : "text-navy-900",

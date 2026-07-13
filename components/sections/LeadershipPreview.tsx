@@ -1,6 +1,9 @@
+import Image from "next/image";
+
 import { ArcMark } from "@/components/brand/ArcMark";
 import { Button } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { IMAGES } from "@/lib/images";
 import { LEADERS } from "@/lib/site";
 import { cn } from "@/lib/cn";
 
@@ -24,15 +27,32 @@ const ACCENT: Record<string, { ring: string; text: string; arc: string }> = {
 
 export function LeadershipPreview() {
   return (
-    <section className="section bg-canvas">
+    <section aria-labelledby="leadership-title" className="section bg-canvas">
       <div className="shell grid gap-12 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-5">
           <SectionHeading
+            id="leadership-title"
             eyebrow="Leadership"
             title="The people accountable for it."
             description="The Group is led by the people who built it — still close enough to the work to answer for it."
           />
-          <Button href="/leadership" variant="secondary" size="lg" className="mt-9">
+
+          <div className="mt-9 overflow-hidden rounded-section shadow-md">
+            <Image
+              src={IMAGES.leadership.src}
+              alt={IMAGES.leadership.alt}
+              placeholder="blur"
+              sizes="(min-width: 1024px) 34vw, 90vw"
+              className="aspect-4/3 w-full object-cover"
+            />
+          </div>
+
+          <Button
+            href="/leadership"
+            variant="secondary"
+            size="lg"
+            className="mt-8"
+          >
             Meet Our Leadership
           </Button>
         </div>

@@ -13,9 +13,10 @@ const ACCENT: Record<string, { icon: string; rule: string }> = {
 
 export function ServicesOverview() {
   return (
-    <section className="section bg-surface">
+    <section aria-labelledby="services-title" className="section bg-surface">
       <div className="shell">
         <SectionHeading
+          id="services-title"
           eyebrow="What We Do"
           title="Services across manufacturing, property and food."
           description="Every service below is delivered by the company that specialises in it — never outsourced, never diluted."

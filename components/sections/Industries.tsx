@@ -1,10 +1,27 @@
+import Image from "next/image";
+
 import { ArcMark } from "@/components/brand/ArcMark";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { IMAGES } from "@/lib/images";
 import { INDUSTRIES } from "@/lib/site";
 
 export function Industries() {
   return (
-    <section className="section relative isolate overflow-hidden bg-navy-950">
+    <section
+      aria-labelledby="industries-title"
+      className="section relative isolate overflow-hidden bg-navy-950"
+    >
+      <Image
+        src={IMAGES.industriesBackdrop.src}
+        alt=""
+        placeholder="blur"
+        sizes="100vw"
+        className="absolute inset-0 -z-20 size-full object-cover opacity-20"
+      />
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 -z-10 bg-linear-to-b from-navy-950 via-navy-950/85 to-navy-950"
+      />
       <div
         aria-hidden="true"
         className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_1px_1px,var(--color-navy-700)_1px,transparent_0)] bg-size-[32px_32px] opacity-30"
@@ -18,6 +35,7 @@ export function Industries() {
 
       <div className="shell">
         <SectionHeading
+          id="industries-title"
           tone="dark"
           eyebrow="Where We Operate"
           title="Six industries, one operating philosophy."
@@ -28,7 +46,7 @@ export function Industries() {
           {INDUSTRIES.map((industry) => (
             <li
               key={industry.name}
-              className="group flex flex-col gap-4 bg-navy-950 p-8 transition-colors duration-300 hover:bg-navy-900"
+              className="group flex flex-col gap-4 bg-navy-950/85 p-8 backdrop-blur-md transition-colors duration-300 hover:bg-navy-900"
             >
               <industry.icon
                 aria-hidden="true"

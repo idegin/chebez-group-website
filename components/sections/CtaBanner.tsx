@@ -6,7 +6,7 @@ import { CONTACT } from "@/lib/site";
 
 export function CtaBanner() {
   return (
-    <section className="section bg-canvas">
+    <section aria-labelledby="cta-title" className="section bg-canvas">
       <div className="shell">
         <div className="relative isolate overflow-hidden rounded-section bg-brand-500 px-8 py-16 sm:px-14 lg:px-20 lg:py-24">
           <ArcMark
@@ -19,7 +19,7 @@ export function CtaBanner() {
           <div className="max-w-2xl">
             <p className="eyebrow text-navy-950/70">Let&rsquo;s work together</p>
 
-            <h2 className="mt-4 text-h1 text-navy-950">
+            <h2 id="cta-title" className="mt-4 text-h1 text-navy-950">
               Let&rsquo;s build the{" "}
               <span className="font-display font-normal italic">future</span>{" "}
               together.
