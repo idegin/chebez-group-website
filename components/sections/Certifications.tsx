@@ -34,7 +34,7 @@ export function Certifications() {
                 {certification.abbr}
               </h3>
 
-              <p className="text-caption font-semibold text-ink-subtle">
+              <p className="text-caption font-semibold text-ink-muted">
                 {certification.name}
               </p>
 
@@ -53,7 +53,7 @@ export function Certifications() {
             >
               <assurance.icon
                 aria-hidden="true"
-                className="mt-0.5 size-6 shrink-0 text-brand-600"
+                className="mt-0.5 size-6 shrink-0 text-brand-700"
               />
               <span>
                 <span className="block font-ui text-h6 font-bold text-navy-900">

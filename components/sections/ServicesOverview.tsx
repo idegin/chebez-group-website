@@ -6,7 +6,7 @@ import { COMPANIES } from "@/lib/site";
 import { cn } from "@/lib/cn";
 
 const ACCENT: Record<string, { icon: string; rule: string }> = {
-  brand: { icon: "text-brand-600", rule: "bg-brand-500" },
+  brand: { icon: "text-brand-700", rule: "bg-brand-500" },
   navy: { icon: "text-navy-800", rule: "bg-navy-800" },
   lime: { icon: "text-lime-700", rule: "bg-lime-500" },
 };
@@ -36,7 +36,7 @@ export function ServicesOverview() {
                 <h3 className="mt-6 font-ui text-h5 font-bold text-navy-900">
                   {company.shortName}
                 </h3>
-                <p className="mt-1 text-caption text-ink-subtle uppercase">
+                <p className="mt-1 text-caption text-ink-muted uppercase">
                   {company.industry}
                 </p>
 

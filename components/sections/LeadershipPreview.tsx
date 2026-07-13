@@ -91,7 +91,7 @@ export function LeadershipPreview() {
                   <p className="mt-1 text-caption font-semibold text-brand-700">
                     {leader.role}
                   </p>
-                  <p className="text-caption text-ink-subtle">{leader.company}</p>
+                  <p className="text-caption text-ink-muted">{leader.company}</p>
                   <p className="mt-4 text-small text-ink-muted">{leader.bio}</p>
                 </div>
               </li>

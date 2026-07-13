@@ -159,7 +159,7 @@ export function Header() {
                                   {company.shortName}
                                 </span>
                               </span>
-                              <span className="text-tiny text-ink-subtle uppercase">
+                              <span className="text-tiny text-ink-muted uppercase">
                                 {company.industry}
                               </span>
                               <span className="text-caption text-ink-muted">
@@ -259,7 +259,7 @@ export function Header() {
                       {item.label}
                       <PiArrowUpRightBold
                         aria-hidden="true"
-                        className="size-4 text-ink-subtle"
+                        className="size-4 text-ink-muted"
                       />
                     </Link>
                   </li>

@@ -83,7 +83,7 @@ export function GroupCompanies() {
                       {company.shortName}
                     </h3>
 
-                    <span className="mt-1 block font-display text-small text-ink-subtle italic">
+                    <span className="mt-1 block font-display text-small text-ink-muted italic">
                       {company.motto}
                     </span>
 

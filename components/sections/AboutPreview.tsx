@@ -9,7 +9,10 @@ import { ABOUT, CONTACT } from "@/lib/site";
 
 export function AboutPreview() {
   return (
-    <section aria-labelledby="about-title" className="section bg-canvas">
+    <section
+      aria-labelledby="about-title"
+      className="section relative isolate overflow-hidden bg-canvas"
+    >
       <div className="shell grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-6">
           <SectionHeading
@@ -34,7 +37,7 @@ export function AboutPreview() {
               <li key={point} className="flex items-start gap-3">
                 <PiCheckCircleBold
                   aria-hidden="true"
-                  className="mt-1 size-5 shrink-0 text-brand-600"
+                  className="mt-1 size-5 shrink-0 text-brand-700"
                 />
                 <span className="text-small text-navy-900">{point}</span>
               </li>

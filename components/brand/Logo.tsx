@@ -40,7 +40,7 @@ export function Logo({ variant = "light", className, priority }: LogoProps) {
         )}
       >
         Chebez{" "}
-        <span className={isDark ? "text-brand-400" : "text-brand-600"}>
+        <span className={isDark ? "text-brand-400" : "text-brand-700"}>
           Group
         </span>
       </span>

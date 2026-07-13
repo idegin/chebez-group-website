@@ -3,7 +3,7 @@ import { DM_Serif_Display, Manrope, Plus_Jakarta_Sans } from "next/font/google";
 
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
-import { CONTACT, SITE, SOCIALS } from "@/lib/site";
+import { COMPANIES, CONTACT, SITE, SOCIALS } from "@/lib/site";
 import "./globals.css";
 
 const manrope = Manrope({
@@ -64,22 +64,57 @@ export const viewport: Viewport = {
   colorScheme: "light",
 };
 
+const address = {
+  "@type": "PostalAddress",
+  streetAddress: `${CONTACT.headOffice.street}, ${CONTACT.headOffice.area}`,
+  addressLocality: CONTACT.headOffice.city,
+  addressCountry: "NG",
+};
+
 const organizationSchema = {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  name: SITE.legalName,
-  url: SITE.url,
-  logo: `${SITE.url}/brand/chebez-group-logo-final.png`,
-  description: SITE.description,
-  email: CONTACT.email,
-  telephone: CONTACT.phones,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: `${CONTACT.headOffice.street}, ${CONTACT.headOffice.area}`,
-    addressLocality: CONTACT.headOffice.city,
-    addressCountry: "NG",
-  },
-  sameAs: SOCIALS.map((social) => social.href),
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${SITE.url}/#organization`,
+      name: SITE.legalName,
+      url: SITE.url,
+      logo: `${SITE.url}/brand/chebez-group-logo-final.png`,
+      description: SITE.description,
+      email: CONTACT.email,
+      telephone: CONTACT.phones,
+      foundingLocation: SITE.foundingLocation,
+      address,
+      sameAs: SOCIALS.map((social) => social.href),
+      subOrganization: COMPANIES.map((company) => ({
+        "@type": "Organization",
+        "@id": `${SITE.url}${company.href}#organization`,
+        name: company.name,
+        url: `${SITE.url}${company.href}`,
+        description: company.summary,
+        parentOrganization: { "@id": `${SITE.url}/#organization` },
+        knowsAbout: company.industry,
+        address,
+      })),
+      contactPoint: {
+        "@type": "ContactPoint",
+        contactType: "sales",
+        telephone: CONTACT.phones[0],
+        email: CONTACT.email,
+        areaServed: "NG",
+        availableLanguage: "English",
+      },
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${SITE.url}/#website`,
+      url: SITE.url,
+      name: SITE.name,
+      description: SITE.description,
+      inLanguage: "en-NG",
+      publisher: { "@id": `${SITE.url}/#organization` },
+    },
+  ],
 };
 
 export default function RootLayout({

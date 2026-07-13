@@ -31,7 +31,7 @@ export function SectionHeading({
         className,
       )}
     >
-      <p className={cn("eyebrow", isDark ? "text-brand-400" : "text-brand-700")}>
+      <p className={cn("eyebrow", isDark ? "text-brand-400" : "text-brand-800")}>
         {eyebrow}
       </p>
       <h2
