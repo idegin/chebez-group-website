@@ -55,27 +55,47 @@ Large typography, generous whitespace, excellent photography, and restrained use
 
 # Brand Identity
 
+Every color below is implemented as a full 50–950 ramp in `app/globals.css`, which is the single source of truth for tokens. The ramps are generated in OKLCH so lightness steps are perceptually even, matching the Tailwind v4 palette method. Reference them as Tailwind utilities (`bg-brand-500`, `text-navy-900`), never as raw hex.
+
+| Token | Ramp | Brand hex sits at |
+| --- | --- | --- |
+| `brand` | Primary green | `brand-500` = `#2BC48B` |
+| `navy` | Secondary navy | `navy-900` = `#01233F` |
+| `lime` | Green accent | `lime-500` = `#99CC66` |
+| `teal` | Dark teal | `teal-950` = `#003333` |
+| `neutral` | Greys | as listed below |
+| `success` / `warning` / `error` / `info` | Semantic | see Semantic Colors |
+
 ## Primary Color
 
 ```css
-#2BC48B
+#2BC48B   /* brand-500 */
 ```
 
 Purpose
 
-* Primary CTA
+* Primary CTA fills
 * Active states
-* Links
 * Highlights
 * Icons
 * Success indicators
+* Accents on dark navy sections
+
+### Contrast rules — non-negotiable
+
+`#2BC48B` is a light green. It carries **2.24:1 against white**, which fails WCAG AA for text and for UI borders. Two rules follow, and both are load-bearing for the WCAG 2.2 AA / Lighthouse 100 targets stated at the end of this document:
+
+* **Never put white text or white icons on `brand-500`.** Text sitting on the green must be `navy-950` (`--color-on-brand`), which gives **8.60:1**.
+* **Never use `brand-500` as text on white or on `canvas`.** Green text on a light surface must be `brand-700` (`#00875C`, **4.55:1**). This is the `--color-link` token.
+
+`brand-500` on `navy-900` is 7.13:1, so the green is at its strongest as an accent on dark sections — that is where it should do most of its work.
 
 ---
 
 ## Secondary Color
 
 ```css
-#01233F
+#01233F   /* navy-900 */
 ```
 
 Purpose
@@ -86,6 +106,7 @@ Purpose
 * Hero overlays
 * Large backgrounds
 * Text emphasis
+* Body text (`--color-ink`), 15.99:1 on white
 
 ---
 
@@ -178,7 +199,10 @@ Reserved for maximum contrast.
 700 #444444
 800 #333333
 900 #1A1A1A
+950 #0D0D0D
 ```
+
+`neutral-500` (`#999999`) is 2.85:1 on white and is **decorative only** — placeholders, disabled text, hairlines. The lightest neutral that passes AA for body text on white is `neutral-600` (`#666666`, 5.74:1), which is the `--color-ink-muted` token for supporting copy.
 
 ---
 
@@ -303,9 +327,11 @@ Never body copy.
 
 # Typography Scale
 
+The sizes below are the **desktop** targets. In `globals.css` the headings are implemented as fluid `clamp()` values that scale with the viewport and land exactly on these numbers at 1280px and above, so a 64px hero does not overflow a 375px phone. Body and smaller sizes are fixed. Use the named utilities — `text-display`, `text-h1`…`text-h6`, `text-lead`, `text-body`, `text-small`, `text-caption`, `text-tiny` — which carry their own line-height, letter-spacing, and weight.
+
 ## Hero Display
 
-64px
+64px (fluid from 40px)
 
 700
 
@@ -670,37 +696,35 @@ Prefer:
 
 ## Primary
 
-Background
+Background `brand-500`
 
-Green
+Text `navy-950` (`--color-on-brand`) — **not white.** White on the brand green is 2.24:1 and fails AA; navy on green is 8.60:1. This also reads as the more considered choice: green-with-white is the default every corporate site reaches for.
 
-White text
+Radius `rounded-button` (14px)
 
-Rounded
-
-Medium shadow
+Shadow `shadow-brand`
 
 Hover
 
 Lift by 2px
 
-Darker green
+`brand-400` — the green gets *brighter*, not darker, so contrast against the navy label improves to 10.46:1 on hover rather than degrading
 
 ---
 
 ## Secondary
 
-White background
+Background `surface` (white)
 
-Dark border
+Border `navy-900`
 
-Dark text
+Text `navy-900`
 
 Hover
 
-Dark background
+Background `navy-900`
 
-White text
+White text (15.99:1)
 
 ---
 
