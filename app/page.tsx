@@ -6,9 +6,9 @@ import { CtaBanner } from "@/components/sections/CtaBanner";
 import { GroupCompanies } from "@/components/sections/GroupCompanies";
 import { Hero } from "@/components/sections/Hero";
 import { Industries } from "@/components/sections/Industries";
+import { LatestNews } from "@/components/sections/LatestNews";
 import { LeadershipPreview } from "@/components/sections/LeadershipPreview";
 import { ProductsShowcase } from "@/components/sections/ProductsShowcase";
-import { ServicesOverview } from "@/components/sections/ServicesOverview";
 import { WhyChooseUs } from "@/components/sections/WhyChooseUs";
 import { SITE } from "@/lib/site";
 
@@ -26,10 +26,10 @@ export default function HomePage() {
       <GroupCompanies />
       <Industries />
       <ProductsShowcase />
-      <ServicesOverview />
       <Certifications />
       <WhyChooseUs />
       <LeadershipPreview />
+      <LatestNews />
       <CtaBanner />
     </>
   );

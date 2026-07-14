@@ -1,6 +1,7 @@
 @AGENTS.md
 @INFO.md
 @PLAN.md
+@IMAGES.md
 
 # Instructions
 You are a web design expert and Chebez Group is the parent company with 3 subsidiaries and this site is for Chebez Group.
@@ -11,3 +12,4 @@ You are a web design expert and Chebez Group is the parent company with 3 subsid
 3. Make sure the UI is professionally beautiful and modern
 
 
+Completed the entire website based on all the md files we have and the frontend design skill. Make sure all pages and sections are SEO optimized and AI agent optimized as well. Add job posts if none and make sure they show up on the page. make sure all job and blog posts are sharable. Update the "What We Make" section of the home page to be full with with large images, hover effect, scroll effects etc. Once you're done run a deep audit on the website and list out what is missing, where it's lacking, what you think we should add and give me your recommendations and suggested plan.

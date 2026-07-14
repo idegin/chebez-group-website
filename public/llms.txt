@@ -20,7 +20,21 @@ Chebez Group provides corporate governance and strategic leadership. Each subsid
 - [Leadership](https://chebezgroup.org/leadership): Executive profiles.
 - [Contact](https://chebezgroup.org/contact): Enquiries and office locations.
 
+## News & Insights
+
+- [What calcium carbonate actually does](https://chebezgroup.org/news/what-calcium-carbonate-does): Why consistency, not chemistry, is what industrial buyers are actually paying for.
+- [Before you buy land in Abuja, verify these things first](https://chebezgroup.org/news/before-you-buy-land-in-abuja): The documentation checks that prevent most Nigerian land disputes.
+- [NAFDAC, SON and HALAL: what each mark actually certifies](https://chebezgroup.org/news/what-certification-actually-means): What each of the three certification marks on Bodyplant Date Syrup does and does not mean.
+
+## Careers
+
+Open roles are listed at [/careers](https://chebezgroup.org/careers). Each role has its own page with full details and a `JobPosting` structured-data record. Applications go to info@chebezgroup.org.
+
 ## Contact
 
 - Head office: Plot C-83 Murtala Mohammed Expressway, Dawaki, Abuja, Nigeria
-- Phone: 09055008884, 09055008882
+- Chebez Group / Chebez Global Venture: 09055008884, 09055008882
+- Chebez Global Venture second site: Plot No. AVS 48 Cadastral Zone 04-07, Gwagwalada District, FCT, Abuja
+- IGA Global: 09110028879
+- Body Plant: 09055008884, 09055008885 — Instagram @bodyplantnature
+- Enquiry form: https://chebezgroup.org/contact

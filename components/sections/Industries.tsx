@@ -1,6 +1,7 @@
 import Image from "next/image";
 
 import { ArcMark } from "@/components/brand/ArcMark";
+import { Button } from "@/components/ui/Button";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { IMAGES } from "@/lib/images";
 import { INDUSTRIES } from "@/lib/site";
@@ -34,13 +35,18 @@ export function Industries() {
       />
 
       <div className="shell">
-        <SectionHeading
-          id="industries-title"
-          tone="dark"
-          eyebrow="Where We Operate"
-          title="Six industries, one operating philosophy."
-          description="The Group works where the basics are decided — what industry is built with, where people live, and what they consume."
-        />
+        <div className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+          <SectionHeading
+            id="industries-title"
+            tone="dark"
+            eyebrow="Where We Operate"
+            title="Six industries, one operating philosophy."
+            description="The Group works where the basics are decided — what industry is built with, where people live, and what they consume."
+          />
+          <Button href="/services" variant="inverse" className="shrink-0">
+            See What We Do
+          </Button>
+        </div>
 
         <ul className="mt-14 grid gap-px overflow-hidden rounded-section border border-white/10 bg-white/10 sm:grid-cols-2 lg:grid-cols-3">
           {INDUSTRIES.map((industry) => (

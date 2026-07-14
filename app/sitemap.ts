@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 
+import { getJobs, getNews } from "@/lib/content";
 import { COMPANIES, SITE } from "@/lib/site";
 
 type Entry = {
@@ -29,13 +30,31 @@ const ENTRIES: Entry[] = [
   { path: "/terms", priority: 0.2, changeFrequency: "yearly" },
 ];
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const buildDate = new Date();
 
-  return ENTRIES.map(({ path, priority, changeFrequency }) => ({
+  const staticEntries = ENTRIES.map(({ path, priority, changeFrequency }) => ({
     url: new URL(path, SITE.url).toString(),
-    lastModified,
+    lastModified: buildDate,
     changeFrequency,
     priority,
   }));
+
+  const [posts, jobs] = await Promise.all([getNews(), getJobs()]);
+
+  const newsEntries = posts.map((post) => ({
+    url: new URL(`/news/${post.slug}`, SITE.url).toString(),
+    lastModified: new Date(post.date),
+    changeFrequency: "yearly" as const,
+    priority: 0.6,
+  }));
+
+  const jobEntries = jobs.map((job) => ({
+    url: new URL(`/careers/${job.slug}`, SITE.url).toString(),
+    lastModified: new Date(job.posted),
+    changeFrequency: "weekly" as const,
+    priority: 0.6,
+  }));
+
+  return [...staticEntries, ...newsEntries, ...jobEntries];
 }

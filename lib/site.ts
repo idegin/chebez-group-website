@@ -183,6 +183,43 @@ export const ABOUT = {
   ],
 } as const;
 
+// TODO: confirm with client — INFO.md leaves the Group-level About, Mission and
+// Vision blank. The copy below is drafted from what the three subsidiaries have
+// in common and must be approved (or replaced) before launch.
+export const GROUP_PURPOSE = {
+  story: [
+    "Chebez Group began with a single question: what do people actually need, and who is making it properly?",
+    "The answer turned into three businesses. One manufactures the mineral that industry is built with and supplies the gas and wire that keep buildings running. One builds and verifies the homes and land people put their savings into. One makes the food that goes into a child's breakfast.",
+    "They serve different markets and answer to different customers. What they share is a refusal to move on quality, and a head office in Abuja that holds each of them to it.",
+  ],
+  mission:
+    "To build businesses that solve for the basic necessities of life — what industry is built with, where people live, and what they put in their bodies — through innovative technology and environmentally responsible practice.",
+  vision:
+    "To become the leading provider of solutions to the basic necessities of life, for the people of our immediate environment and the world at large.",
+  governance: [
+    {
+      title: "Independent operation",
+      description:
+        "Each company runs its own operations, sets its own targets, and owns its own results. The Group does not run them by committee.",
+    },
+    {
+      title: "One quality standard",
+      description:
+        "Independence stops at quality. Every company is held to the same standard, and certification is verified by outside bodies rather than asserted by us.",
+    },
+    {
+      title: "Ethical practice",
+      description:
+        "Honesty and transparency in what we claim, what we sell, and what we document. We do what we say we will do.",
+    },
+    {
+      title: "Environmental responsibility",
+      description:
+        "Healthy and environment-friendly practice in production and delivery. Growth never comes at the environment's expense.",
+    },
+  ],
+} as const;
+
 export type Industry = {
   name: string;
   description: string;
@@ -345,6 +382,72 @@ export const VALUES: Value[] = [
     description:
       "Outstanding results across operations, commerce and people. Good enough is not our standard.",
     icon: PiMedalBold,
+  },
+];
+
+export type Service = {
+  name: string;
+  description: string;
+  deliveredBy: string;
+  companySlug: string;
+  href: string;
+  icon: IconType;
+};
+
+export const SERVICES: Service[] = [
+  {
+    name: "Manufacturing",
+    description:
+      "Calcium carbonate produced to consistent industry specification, under strict quality control.",
+    deliveredBy: "Chebez Global Venture",
+    companySlug: "chebez-global-venture",
+    href: "/companies/chebez-global-venture",
+    icon: PiFactoryBold,
+  },
+  {
+    name: "Industrial Supply",
+    description:
+      "AC gas and copper wire supplied to industrial, commercial and construction clients.",
+    deliveredBy: "Chebez Global Venture",
+    companySlug: "chebez-global-venture",
+    href: "/companies/chebez-global-venture",
+    icon: PiPackageBold,
+  },
+  {
+    name: "Property Development & Sales",
+    description:
+      "Land acquisition, residential development, leasing and rentals — with title verified before you commit.",
+    deliveredBy: "IGA Global",
+    companySlug: "iga-global",
+    href: "/companies/iga-global",
+    icon: PiBuildingApartmentBold,
+  },
+  {
+    name: "Investment Advisory",
+    description:
+      "Guidance on where property returns actually come from, and what a market is really worth.",
+    deliveredBy: "IGA Global",
+    companySlug: "iga-global",
+    href: "/companies/iga-global",
+    icon: PiTrendUpBold,
+  },
+  {
+    name: "Food Manufacturing",
+    description:
+      "Plant-based food production from the date fruit, certified by NAFDAC, SON and HALAL.",
+    deliveredBy: "Body Plant",
+    companySlug: "body-plant",
+    href: "/companies/body-plant",
+    icon: PiLeafBold,
+  },
+  {
+    name: "Distribution",
+    description:
+      "Bulk and small-scale delivery nationwide, plus retail and supermarket supply.",
+    deliveredBy: "Body Plant & Chebez Global Venture",
+    companySlug: "body-plant",
+    href: "/companies/body-plant",
+    icon: PiTruckBold,
   },
 ];
 

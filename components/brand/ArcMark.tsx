@@ -1,3 +1,5 @@
+import type { CSSProperties } from "react";
+
 import { cn } from "@/lib/cn";
 
 type ArcMarkProps = {
@@ -5,6 +7,7 @@ type ArcMarkProps = {
   topClassName?: string;
   bottomClassName?: string;
   strokeWidth?: number;
+  style?: CSSProperties;
 };
 
 export function ArcMark({
@@ -12,6 +15,7 @@ export function ArcMark({
   topClassName = "stroke-navy-900",
   bottomClassName = "stroke-brand-500",
   strokeWidth = 44,
+  style,
 }: ArcMarkProps) {
   return (
     <svg
@@ -19,6 +23,7 @@ export function ArcMark({
       fill="none"
       aria-hidden="true"
       focusable="false"
+      style={style}
       className={cn("shrink-0", className)}
     >
       <path

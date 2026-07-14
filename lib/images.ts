@@ -5,7 +5,15 @@ import aboutOperations from "@/public/images/about-operations.webp";
 import companyBodyPlant from "@/public/images/company-body-plant.webp";
 import companyChebezGlobalVenture from "@/public/images/company-chebez-global-venture.webp";
 import companyIgaGlobal from "@/public/images/company-iga-global.webp";
+import heroAbout from "@/public/images/hero-about.webp";
+import heroCareers from "@/public/images/hero-careers.webp";
+import heroContact from "@/public/images/hero-contact.webp";
 import heroIndustry from "@/public/images/hero-industry.webp";
+import heroLeadership from "@/public/images/hero-leadership.webp";
+import heroNews from "@/public/images/hero-news.webp";
+import wideBodyPlant from "@/public/images/wide-body-plant.webp";
+import wideChebezGlobalVenture from "@/public/images/wide-chebez-global-venture.webp";
+import wideIgaGlobal from "@/public/images/wide-iga-global.webp";
 import industriesBackdrop from "@/public/images/industries-backdrop.webp";
 import leadershipOffice from "@/public/images/leadership-office.webp";
 import productAcGas from "@/public/images/product-ac-gas.webp";
@@ -47,7 +55,50 @@ export const IMAGES = {
     src: leadershipOffice,
     alt: "Two colleagues reviewing work together at a laptop in a meeting room.",
   },
+  heroAbout: {
+    src: heroAbout,
+    alt: "",
+  },
+  heroLeadership: {
+    src: heroLeadership,
+    alt: "",
+  },
+  heroNews: {
+    src: heroNews,
+    alt: "",
+  },
+  heroCareers: {
+    src: heroCareers,
+    alt: "",
+  },
+  heroContact: {
+    src: heroContact,
+    alt: "",
+  },
+  heroProducts: {
+    src: productCopperWire,
+    alt: "",
+  },
+  heroServices: {
+    src: industriesBackdrop,
+    alt: "",
+  },
 } satisfies Record<string, Media>;
+
+export const COMPANY_WIDE_IMAGES: Record<string, Media> = {
+  "chebez-global-venture": {
+    src: wideChebezGlobalVenture,
+    alt: "An industrial processing plant lit up against the night sky.",
+  },
+  "iga-global": {
+    src: wideIgaGlobal,
+    alt: "Modern waterfront apartment buildings under an open sky.",
+  },
+  "body-plant": {
+    src: wideBodyPlant,
+    alt: "A spread of fresh, natural plant-based ingredients laid out on a wooden table.",
+  },
+};
 
 export const COMPANY_IMAGES: Record<string, Media> = {
   "chebez-global-venture": {

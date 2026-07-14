@@ -118,7 +118,7 @@
   --color-line: var(--color-neutral-300);
   --color-line-strong: var(--color-neutral-400);
   --color-on-brand: var(--color-navy-950);
-  --color-link: var(--color-brand-700);
+  --color-link: var(--color-brand-800);
 
   --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
   --font-ui: var(--font-jakarta), var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
@@ -216,6 +216,17 @@
       transform: rotate(360deg);
     }
   }
+
+  @keyframes reveal-up {
+    from {
+      opacity: 0;
+      transform: translateY(40px) scale(0.98);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
 }
 
 @layer base {
@@ -291,6 +302,32 @@
 
   @media (width >= 80rem) {
     padding-block: --spacing(30);
+  }
+}
+
+@utility shell-wide {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: --spacing(5);
+
+  @media (width >= 48rem) {
+    padding-inline: --spacing(8);
+  }
+
+  @media (width >= 80rem) {
+    padding-inline: --spacing(10);
+  }
+}
+
+/* Scroll-driven reveal. Guarded by @supports so browsers without
+   animation-timeline never apply the hidden from-state. */
+@utility reveal {
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
   }
 }
 
