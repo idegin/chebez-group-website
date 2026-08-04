@@ -28,6 +28,8 @@ const ENTRIES: Entry[] = [
   { path: "/careers", priority: 0.5, changeFrequency: "weekly" },
   { path: "/privacy-policy", priority: 0.2, changeFrequency: "yearly" },
   { path: "/terms", priority: 0.2, changeFrequency: "yearly" },
+  { path: "/articles/ifeora-emeka", priority: 0.4, changeFrequency: "yearly" },
+  { path: "/articles/idegin-technologies", priority: 0.4, changeFrequency: "yearly" },
 ];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
