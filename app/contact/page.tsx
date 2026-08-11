@@ -32,7 +32,7 @@ const FAQS = [
   {
     question: "Which company should I contact?",
     answer:
-      "If you need calcium carbonate, AC gas or copper wire, that is Chebez Global Venture. Property, land or investment advice is IGA Global. Date syrup and date tea is Body Plant. If you are not sure, send the enquiry to the Group and we will route it.",
+      "If you need calcium carbonate or industrial minerals, that is Chebez Global Venture. Property, land or investment advice is IGA Global. Date syrup and date tea is Body Plant. If you are not sure, send the enquiry to the Group and we will route it.",
   },
   {
     question: "Do you handle bulk orders?",

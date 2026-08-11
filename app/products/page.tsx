@@ -13,7 +13,7 @@ import { cn } from "@/lib/cn";
 export const metadata: Metadata = {
   title: "Products",
   description:
-    "Calcium carbonate, AC gas, copper wire, residential properties, land, date syrup and date tea — every product made or supplied by a Chebez Group company.",
+    "Calcium carbonate, mining, residential properties, land, date syrup and date tea — every product made or supplied by a Chebez Group company.",
   alternates: { canonical: "/products" },
 };
 

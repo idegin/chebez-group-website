@@ -16,9 +16,7 @@ import wideChebezGlobalVenture from "@/public/images/wide-chebez-global-venture.
 import wideIgaGlobal from "@/public/images/wide-iga-global.webp";
 import industriesBackdrop from "@/public/images/industries-backdrop.webp";
 import leadershipOffice from "@/public/images/leadership-office.webp";
-import productAcGas from "@/public/images/product-ac-gas.webp";
 import productCalciumCarbonate from "@/public/images/product-calcium-carbonate.webp";
-import productCopperWire from "@/public/images/product-copper-wire.webp";
 import productDateSyrup from "@/public/images/product-date-syrup.webp";
 import productDateTea from "@/public/images/product-date-tea.webp";
 import productLand from "@/public/images/product-land.webp";
@@ -76,7 +74,7 @@ export const IMAGES = {
     alt: "",
   },
   heroProducts: {
-    src: productCopperWire,
+    src: productCalciumCarbonate,
     alt: "",
   },
   heroServices: {
@@ -120,13 +118,9 @@ export const PRODUCT_IMAGES: Record<string, Media> = {
     src: productCalciumCarbonate,
     alt: "A close-up of fine white calcium carbonate powder.",
   },
-  "AC Gas": {
-    src: productAcGas,
-    alt: "Technicians servicing air-conditioning units mounted on the facade of a building.",
-  },
-  "Copper Wire": {
-    src: productCopperWire,
-    alt: "Bundled strands of bright copper wire, lit so the metal glows.",
+  Mining: {
+    src: aboutAerial,
+    alt: "Aerial view of an industrial minerals operation and loading yard.",
   },
   "Residential Properties": {
     src: productResidentialProperties,

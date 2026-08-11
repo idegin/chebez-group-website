@@ -6,10 +6,8 @@ import {
   PiFactoryBold,
   PiFireBold,
   PiLeafBold,
-  PiLightningBold,
   PiMapPinAreaBold,
   PiMountainsBold,
-  PiSnowflakeBold,
 } from "react-icons/pi";
 
 import type { CompanyAccent } from "@/lib/site";
@@ -76,7 +74,7 @@ export const COMPANY_PROFILES: CompanyProfile[] = [
     icon: PiFactoryBold,
     imageKey: "chebez-global-venture",
     about: [
-      "Chebez Global Venture Ltd is a diversified company specializing in the manufacturing of premium calcium carbonate and the supply of AC gas and copper wire for industrial, commercial, and construction applications.",
+      "Chebez Global Venture Ltd is a diversified company specializing in the mining and manufacturing of premium calcium carbonate and industrial minerals for industrial, commercial, and construction applications.",
       "Committed to quality, innovation, and customer satisfaction, we deliver reliable products and solutions that support the needs of businesses and communities — providing exceptional value while advancing our vision of becoming a leading provider of essential products and services.",
     ],
     mission:
@@ -118,8 +116,7 @@ export const COMPANY_PROFILES: CompanyProfile[] = [
     ],
     services: [
       "Calcium carbonate production",
-      "AC gas supply and distribution",
-      "Copper wire supply",
+      "Mineral mining and processing",
       "Bulk and small-scale orders",
       "Nationwide delivery",
       "Industrial solutions",
@@ -137,27 +134,20 @@ export const COMPANY_PROFILES: CompanyProfile[] = [
           "Plastics",
           "Industrial processes",
         ],
-        icon: PiMountainsBold,
+        icon: PiFactoryBold,
       },
       {
-        name: "AC Gas",
-        imageKey: "AC Gas",
+        name: "Mining & Raw Minerals",
+        imageKey: "Mining",
         description:
-          "Quality air-conditioning and refrigeration gases, sourced and delivered with a focus on safety, efficiency, and customer satisfaction.",
+          "In-house extraction and processing of industrial minerals — principally the limestone behind our calcium carbonate — giving us control of quality, consistency and supply from the ground up.",
         applications: [
-          "Residential cooling",
-          "Commercial cooling",
-          "Industrial cooling systems",
+          "Raw mineral supply",
+          "Manufacturing feedstock",
+          "Construction",
+          "Industrial processes",
         ],
-        icon: PiSnowflakeBold,
-      },
-      {
-        name: "Copper Wire",
-        imageKey: "Copper Wire",
-        description:
-          "Durable, high-performance copper wire designed to support efficient power transmission and long-lasting performance.",
-        applications: ["Electrical", "Construction", "Industrial applications"],
-        icon: PiLightningBold,
+        icon: PiMountainsBold,
       },
     ],
     leaders: [
@@ -165,7 +155,7 @@ export const COMPANY_PROFILES: CompanyProfile[] = [
         name: "Mr. Gabriel Iweka",
         role: "Founder & Chief Executive Officer",
         initials: "GI",
-        bio: "Provides strategic leadership and oversees the company's growth, operations, and business development. His vision and commitment to quality have guided the company from its inception to becoming a trusted provider of calcium carbonate, AC gas, and copper wire solutions.",
+        bio: "Provides strategic leadership and oversees the company's growth, operations, and business development. His vision and commitment to quality have guided the company from its inception to becoming a trusted provider of calcium carbonate and industrial mineral solutions.",
       },
       {
         name: "Mrs. Chinazorkam Iweka-Obuge",
@@ -178,7 +168,7 @@ export const COMPANY_PROFILES: CompanyProfile[] = [
       {
         question: "What products does Chebez Global Venture Ltd offer?",
         answer:
-          "We manufacture calcium carbonate and supply AC gas and copper wires.",
+          "We mine and manufacture premium calcium carbonate and supply industrial minerals.",
       },
       {
         question: "Who are your products designed for?",

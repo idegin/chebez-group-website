@@ -112,12 +112,11 @@ export const COMPANIES: Company[] = [
     industry: "Manufacturing & Industrial Supply",
     motto: "Driven by Quality. Defined by Results.",
     summary:
-      "Premium calcium carbonate manufacturing, plus AC gas and copper wire supply for industrial, commercial and construction clients.",
-    offerings: ["Calcium Carbonate", "AC Gas", "Copper Wire"],
+      "Premium calcium carbonate manufacturing and in-house mineral mining for industrial, commercial and construction clients.",
+    offerings: ["Calcium Carbonate", "Mining"],
     services: [
       "Calcium carbonate production",
-      "AC gas supply & distribution",
-      "Copper wire supply",
+      "Mineral mining & processing",
       "Bulk & nationwide delivery",
     ],
     href: "/companies/chebez-global-venture",
@@ -189,7 +188,7 @@ export const ABOUT = {
 export const GROUP_PURPOSE = {
   story: [
     "Chebez Group began with a single question: what do people actually need, and who is making it properly?",
-    "The answer turned into three businesses. One manufactures the mineral that industry is built with and supplies the gas and wire that keep buildings running. One builds and verifies the homes and land people put their savings into. One makes the food that goes into a child's breakfast.",
+    "The answer turned into three businesses. One mines and manufactures the minerals that industry is built with. One builds and verifies the homes and land people put their savings into. One makes the food that goes into a child's breakfast.",
     "They serve different markets and answer to different customers. What they share is a refusal to move on quality, and a head office in Abuja that holds each of them to it.",
   ],
   mission:
@@ -236,7 +235,7 @@ export const INDUSTRIES: Industry[] = [
   {
     name: "Industrial Supply",
     description:
-      "AC gas and copper wire supplied at both small-scale and bulk volume.",
+      "Mined industrial minerals and calcium carbonate supplied at both small-scale and bulk volume.",
     icon: PiTruckBold,
   },
   {
@@ -285,18 +284,9 @@ export const PRODUCTS: Product[] = [
     accent: "navy",
   },
   {
-    name: "AC Gas",
+    name: "Mining",
     description:
-      "Air-conditioning and refrigeration gases for residential, commercial and industrial cooling.",
-    company: "Chebez Global Venture",
-    companySlug: "chebez-global-venture",
-    href: "/companies/chebez-global-venture",
-    accent: "navy",
-  },
-  {
-    name: "Copper Wire",
-    description:
-      "Durable, high-performance copper wire for electrical, construction and industrial use.",
+      "In-house mineral extraction and processing — the mined raw materials behind our calcium carbonate, supplied to industry direct.",
     company: "Chebez Global Venture",
     companySlug: "chebez-global-venture",
     href: "/companies/chebez-global-venture",
@@ -407,7 +397,7 @@ export const SERVICES: Service[] = [
   {
     name: "Industrial Supply",
     description:
-      "AC gas and copper wire supplied to industrial, commercial and construction clients.",
+      "Mined industrial minerals and calcium carbonate supplied to industrial, commercial and construction clients.",
     deliveredBy: "Chebez Global Venture",
     companySlug: "chebez-global-venture",
     href: "/companies/chebez-global-venture",
@@ -516,7 +506,7 @@ export const LEADERS: Leader[] = [
     name: "Gabriel Iweka",
     role: "Founder & Chief Executive Officer",
     company: "Chebez Global Venture",
-    bio: "Provides strategic leadership across the Group, overseeing growth, operations and business development. His commitment to quality has guided the company from inception to a trusted supplier of calcium carbonate, AC gas and copper wire.",
+    bio: "Provides strategic leadership across the Group, overseeing growth, operations and business development. His commitment to quality has guided the company from inception to a trusted manufacturer of calcium carbonate and industrial minerals.",
     initials: "GI",
     accent: "brand",
   },
