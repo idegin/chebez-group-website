@@ -141,7 +141,7 @@ export function ContactForm() {
             autoComplete="tel"
             defaultValue={values.phone}
             className={cn(field, "border-neutral-300")}
-            placeholder="0905 500 8884"
+            placeholder="0905 500 8883"
           />
         </div>
 

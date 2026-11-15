@@ -45,7 +45,7 @@ export const CONTACT = {
       return `${this.street}, ${this.area}, ${this.city}, ${this.country}`;
     },
   },
-  phones: ["09055008884", "09055008882"],
+  phones: ["09055008883", "09055008882"],
   // TODO: confirm with client — no group email address is documented in INFO.md.
   email: "info@chebezgroup.org",
   hours: [

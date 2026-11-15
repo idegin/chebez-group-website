@@ -196,7 +196,7 @@ export const COMPANY_PROFILES: CompanyProfile[] = [
         "Plot C-83 Murtala Mohammed Expressway, Dawaki, Abuja",
         "Plot No. AVS 48 Cadastral Zone 04-07, Gwagwalada District, FCT, Abuja",
       ],
-      phones: ["09055008884", "09055008882"],
+      phones: ["09055008883", "09055008882"],
     },
   },
   {
@@ -301,7 +301,7 @@ export const COMPANY_PROFILES: CompanyProfile[] = [
     ],
     contact: {
       addresses: ["Plot C-83 Murtala Mohammed Expressway, Dawaki, Abuja"],
-      phones: ["09110028879"],
+      phones: ["09055008883", "09055008882"],
     },
   },
   {
@@ -410,7 +410,7 @@ export const COMPANY_PROFILES: CompanyProfile[] = [
       addresses: [
         "Plot C-83 Murtala Mohammed Expressway, Dawaki, Abuja",
       ],
-      phones: ["09055008884", "09055008885"],
+      phones: ["09055008883", "09055008882"],
       instagram: "https://instagram.com/bodyplantnature",
     },
   },
